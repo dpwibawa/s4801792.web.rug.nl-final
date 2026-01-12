@@ -1,0 +1,162 @@
+body {
+	background-color:white ;
+	text-align: center;
+	font-family: "Times New Roman", Times, serif;
+	letter-spacing: 1.5pt;
+}
+
+
+/*== NAVIGATION --*/
+/* Top bar + navigation */
+#container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Full width bar */
+.nav-wrapper {
+  margin: 30px auto 0 auto;
+  border-top: 2px solid goldenrod;
+  border-bottom: 2px solid goldenrod;
+}
+
+/* Navigation bar */
+#navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 5px 15px 8px;
+  background-color: white;  
+  text-align: center;
+}
+
+#navigation .logo {
+  height: 80px;
+}
+
+/* Navigation links */
+#navigation a {
+  display: inline-block;
+  color: black;
+  font-family: "Times New Roman", serif;
+  font-size: 15px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0 10px;          
+}
+
+#navigation a:hover {
+  text-decoration: underline;
+}
+
+#navigation a.active {
+  text-decoration: underline;
+}
+
+
+/*== HEADINGS ==*/
+h2, h3, h4, h5, h6 {
+    font-family: "Times New Roman", serif;
+}
+
+h2 {
+	color: black;
+	font-size: 80px;
+	font-weight: 100;
+	letter-spacing: 3px;
+	margin: 30px 0;
+}
+
+
+h3 {
+	color: goldenrod;
+	font-size: 30px;
+	font-weight: 100;
+	letter-spacing: 3px;
+	margin: 2px 0;
+}
+
+h4 {
+	color: gray;
+	font-size: 15px;
+	font-weight: 100;
+	letter-spacing: 3px;
+	margin: 6px 0;
+}
+
+h5 {
+  color: black;
+  font-size: 18px;
+  letter-spacing: 1.5px;
+  font-weight: 50;
+  text-align: justify;
+  line-height: 1.5;
+  margin: 25px 2px 15px 2px;
+}
+
+h6 {
+  color: goldenrod;
+  font-size: 16px;
+  font-weight: 70;
+  letter-spacing: 3px;
+  text-align: center;
+  margin: 10px 0;
+}
+
+h7 {
+  margin: 8px 2px 4px 2px;
+  text-align: right;
+}
+
+h7 a {
+  display: block;
+  color: black;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-transform: uppercase;
+  font-family: "Times New Roman", serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+
+/*== IMAGES & CAPTIONS ==*/
+.photo-credit {
+  font-size: 12px;
+  color: gray;
+  font-style: normal;
+  font-weight: bold;
+}
+
+
+/*== MOBILE LAYOUT ==*/
+@media screen and (max-width: 800px){
+
+/* Navigation bar */
+  #navigation {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 10px 12px;
+  }
+
+
+
+  #navigation a {
+    font-size: 14px;  
+    padding: 0 6px;    
+  }
+
+  /* Main page wrapper */
+  #container {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 16px;  
+  }
+}
